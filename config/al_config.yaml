@@ -1,0 +1,5 @@
+active_learning:
+  uncertainty_range: [0.4, 0.6]  # 置信度不確定區間
+  iou_match_thresh: 0.5          # 雙模態匹配的 IoU 閾值
+  conf_diff_thresh: 0.4          # 雙模態置信度分歧閾值
+  save_dir: "./data/al_hard_samples" # 困難樣本儲存路徑

@@ -1,0 +1,7 @@
+mqtt:
+  broker: "mqttgo.io"       # 替換為您的 MQTT Broker
+  port: 1883
+  client_id: "orchard_edge_01"
+  topics:
+    alert: "orchard/macaque/alert"
+    status: "orchard/device/status"

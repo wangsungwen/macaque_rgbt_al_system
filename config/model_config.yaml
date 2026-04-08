@@ -1,0 +1,17 @@
+model:
+  rgb_weight: "./models/weights/yolo_rgb.pt"
+  thermal_weight: "./models/weights/yolo_thermal.pt"
+  img_size: 640
+  conf_thresh: 0.25
+  iou_thresh: 0.45
+  device: "cuda:0"
+
+# [新增] 追蹤器設定
+tracking:
+  tracker_type: "botsort"        # 支援 "bytetrack" 或 "botsort"
+  track_high_thresh: 0.5         # 追蹤起始置信度閾值
+  track_low_thresh: 0.1          # 維持追蹤的最低置信度閾值
+  match_thresh: 0.8              # 匈牙利演算法匹配閾值
+  # BoT-SORT 專屬設定
+  cmc_method: "sparseOptFlow"    # 相機運動補償方法 (稀疏光流)
+  with_reid: False               # 是否啟用 Re-ID 特徵擷取 (需額外模型，邊緣端為求效能通常設 False)

@@ -1,0 +1,8 @@
+training:
+  epochs: 100
+  batch_size: 16
+  img_size: 640
+  patience: 20           # Early stopping 的忍受 epochs 數
+  device: "cpu"          # 使用 "cpu" 或 GPU 編號 (如 "0")
+  workers: 8             # 資料載入的執行緒數量
+  project_dir: "./runs"  # 訓練結果與權重儲存目錄
